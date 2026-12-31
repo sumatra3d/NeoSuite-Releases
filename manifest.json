@@ -106,13 +106,13 @@
     {
       "id": "neoguard",
       "name": "NeoGuard",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "exe": "NeoGuard.exe",
       "dir": "NeoGuard",
-      "file": "NeoGuard-Setup-v1.0.0.exe",
-      "size": 2415216,
-      "sha256": "e6eb3d5129d12b38f8f316364bb6271d29e60efd0d053475623b7972560adbd9",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoGuard-Setup-v1.0.0.exe"
+      "file": "NeoGuard-Setup-v1.0.1.exe",
+      "size": 2457238,
+      "sha256": "042f0f73beb930ba907a9a1abe9decdaadc48d9d35bf582f66bbdbebec29d377",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoGuard-Setup-v1.0.1.exe"
     }
   ]
 }
