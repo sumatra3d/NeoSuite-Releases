@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-31T11:40:00+09:00",
+  "generated": "2026-12-31T11:40:50+09:00",
   "repository": "https://github.com/sumatra3d/NeoSuite-Releases",
   "latest_tag": "latest",
   "apps": [
@@ -91,6 +91,17 @@
       "size": 2389257,
       "sha256": "064ed5fa015229de4151d3328ca8c79621e7dc5b3e61de81a815b11de645f43a",
       "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoDoc-Setup-v1.1.1.exe"
+    },
+    {
+      "id": "neoupdater",
+      "name": "NeoUpdater",
+      "version": "1.0.0",
+      "exe": "NeoUpdater.exe",
+      "dir": "NeoUpdater",
+      "file": "NeoUpdater-Setup-v1.0.0.exe",
+      "size": 2317588,
+      "sha256": "4c16c5d41d9c8151c8d2983ee958b0d3ff1e22ce8adb331feec5e75442a6587c",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoUpdater-Setup-v1.0.0.exe"
     }
   ]
 }
