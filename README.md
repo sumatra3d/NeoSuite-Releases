@@ -61,7 +61,7 @@ https://raw.githubusercontent.com/sumatra3d/NeoSuite-Releases/main/manifest.json
 | NeoSee | 2.2.7 | `NeoSee-Setup-v2.2.7.exe` | 2336241 | `93e169245b118afde9750c67e8d487ed31b53cdf7728147436d682c5c6da6c50` |
 | NeoExplorer | 1.0.4 | `NeoExplorer-Setup-v1.0.4.exe` | 2345127 | `687e014a73a26c6b0edf9962255af55778e5b371d6ad8885b00b99a8415e6372` |
 | NeoDoc | 1.1.1 | `NeoDoc-Setup-v1.1.1.exe` | 2389257 | `064ed5fa015229de4151d3328ca8c79621e7dc5b3e61de81a815b11de645f43a` |
-| NeoUpdater | 1.0.1 | `NeoUpdater-Setup-v1.0.1.exe` | 2317731 | `bd19761f2a1a56731beee7baf4accebfcd4232f97e620f777c53be8ab208f72b` |
+| NeoUpdater | 1.0.2 | `NeoUpdater-Setup-v1.0.2.exe` | 2317739 | `6d26b1bd3c63807d6a9951a061293e3aa389f5a20db15e098273bc0aceb766b6` |
 | NeoGuard | 1.0.1 | `NeoGuard-Setup-v1.0.1.exe` | 2457238 | `042f0f73beb930ba907a9a1abe9decdaadc48d9d35bf582f66bbdbebec29d377` |
 | NeoShot | 1.0.0 | `NeoShot-Setup-v1.0.0.exe` | 2297036 | `e2447b76c47eba0289d7b594c4595bd7f9775a87283df5ddc759ecb9a1a4b751` |
 

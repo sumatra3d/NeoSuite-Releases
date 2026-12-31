@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2027-01-01T05:38:46+09:00",
+  "generated": "2027-01-01T05:44:30+09:00",
   "repository": "https://github.com/sumatra3d/NeoSuite-Releases",
   "latest_tag": "latest",
   "apps": [
@@ -95,13 +95,13 @@
     {
       "id": "neoupdater",
       "name": "NeoUpdater",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "exe": "NeoUpdater.exe",
       "dir": "NeoUpdater",
-      "file": "NeoUpdater-Setup-v1.0.1.exe",
-      "size": 2317731,
-      "sha256": "bd19761f2a1a56731beee7baf4accebfcd4232f97e620f777c53be8ab208f72b",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoUpdater-Setup-v1.0.1.exe"
+      "file": "NeoUpdater-Setup-v1.0.2.exe",
+      "size": 2317739,
+      "sha256": "6d26b1bd3c63807d6a9951a061293e3aa389f5a20db15e098273bc0aceb766b6",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoUpdater-Setup-v1.0.2.exe"
     },
     {
       "id": "neoguard",
