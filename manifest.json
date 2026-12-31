@@ -95,13 +95,13 @@
     {
       "id": "neoupdater",
       "name": "NeoUpdater",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "exe": "NeoUpdater.exe",
       "dir": "NeoUpdater",
-      "file": "NeoUpdater-Setup-v1.0.0.exe",
-      "size": 2317588,
-      "sha256": "4c16c5d41d9c8151c8d2983ee958b0d3ff1e22ce8adb331feec5e75442a6587c",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoUpdater-Setup-v1.0.0.exe"
+      "file": "NeoUpdater-Setup-v1.0.1.exe",
+      "size": 2317731,
+      "sha256": "bd19761f2a1a56731beee7baf4accebfcd4232f97e620f777c53be8ab208f72b",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoUpdater-Setup-v1.0.1.exe"
     },
     {
       "id": "neoguard",
