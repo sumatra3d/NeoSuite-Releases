@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "generated": "2026-12-31T11:40:00+09:00",
+  "repository": "https://github.com/sumatra3d/NeoSuite-Releases",
+  "latest_tag": "latest",
+  "apps": [
+    {
+      "id": "neouninst",
+      "name": "NeoUninst",
+      "version": "1.1.7",
+      "exe": "NeoUninst.exe",
+      "dir": "NeoUninst",
+      "file": "NeoUninst-Setup-v1.1.7.exe",
+      "size": 2324160,
+      "sha256": "1d08091c8840e1564d2d5d5943362e70a8b6a28298f1ea27d77876c23f3f360c",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoUninst-Setup-v1.1.7.exe"
+    },
+    {
+      "id": "neoplay",
+      "name": "NeoPlay",
+      "version": "1.0.5",
+      "exe": "NeoPlay.exe",
+      "dir": "NeoPlay",
+      "file": "NeoPlay-Setup-v1.0.5.exe",
+      "size": 37254654,
+      "sha256": "aa072e3a67fd84cb8ed94f308af8ec4daf94f8b0bba46b5570cbf2c8baf257b9",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoPlay-Setup-v1.0.5.exe"
+    },
+    {
+      "id": "neoblock",
+      "name": "NeoBlock",
+      "version": "1.0.4",
+      "exe": "NeoBlock.exe",
+      "dir": "NeoBlock",
+      "file": "NeoBlock-Setup-v1.0.4.exe",
+      "size": 2374015,
+      "sha256": "6168f02650fa845b9bad2fe4dd0c42899b9f11158c55ce8dad42da45c1e1a0b7",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoBlock-Setup-v1.0.4.exe"
+    },
+    {
+      "id": "neozip",
+      "name": "NeoZip",
+      "version": "1.0.6",
+      "exe": "NeoZip.exe",
+      "dir": "NeoZip",
+      "file": "NeoZip-Setup-v1.0.6.exe",
+      "size": 3078970,
+      "sha256": "a3a355d6c31f4f392ca7b925b5feca526ce799213dbcdb310c6d4677814b88c8",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoZip-Setup-v1.0.6.exe"
+    },
+    {
+      "id": "neopad",
+      "name": "NeoPad",
+      "version": "1.2.7",
+      "exe": "NeoPad.exe",
+      "dir": "NeoPad",
+      "file": "NeoPad-Setup-v1.2.7.exe",
+      "size": 2364653,
+      "sha256": "31e87db3d05750e5ec18b3e967e9ce5aa70554413a9c1a4d8d656d3df58ec8ba",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoPad-Setup-v1.2.7.exe"
+    },
+    {
+      "id": "neosee",
+      "name": "NeoSee",
+      "version": "2.2.7",
+      "exe": "NeoSee.exe",
+      "dir": "NeoSee",
+      "file": "NeoSee-Setup-v2.2.7.exe",
+      "size": 2336241,
+      "sha256": "93e169245b118afde9750c67e8d487ed31b53cdf7728147436d682c5c6da6c50",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoSee-Setup-v2.2.7.exe"
+    },
+    {
+      "id": "neoexplorer",
+      "name": "NeoExplorer",
+      "version": "1.0.3",
+      "exe": "NeoExplorer.exe",
+      "dir": "NeoExplorer",
+      "file": "NeoExplorer-Setup-v1.0.3.exe",
+      "size": 2337592,
+      "sha256": "5d4a28a39ca07951ba9808dab445b167c779bf5f66078336258ad6f6ae7a02a0",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoExplorer-Setup-v1.0.3.exe"
+    },
+    {
+      "id": "neodoc",
+      "name": "NeoDoc",
+      "version": "1.1.1",
+      "exe": "NeoHWP.exe",
+      "dir": "NeoDoc",
+      "file": "NeoDoc-Setup-v1.1.1.exe",
+      "size": 2389257,
+      "sha256": "064ed5fa015229de4151d3328ca8c79621e7dc5b3e61de81a815b11de645f43a",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoDoc-Setup-v1.1.1.exe"
+    }
+  ]
+}
