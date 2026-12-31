@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generated": "2026-12-31T11:40:50+09:00",
+  "generated": "2026-12-31T12:17:12+09:00",
   "repository": "https://github.com/sumatra3d/NeoSuite-Releases",
   "latest_tag": "latest",
   "apps": [
     {
       "id": "neouninst",
       "name": "NeoUninst",
-      "version": "1.1.7",
+      "version": "1.1.8",
       "exe": "NeoUninst.exe",
       "dir": "NeoUninst",
-      "file": "NeoUninst-Setup-v1.1.7.exe",
-      "size": 2324160,
-      "sha256": "1d08091c8840e1564d2d5d5943362e70a8b6a28298f1ea27d77876c23f3f360c",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoUninst-Setup-v1.1.7.exe"
+      "file": "NeoUninst-Setup-v1.1.8.exe",
+      "size": 2325123,
+      "sha256": "ce03d0ed40bd0285d5921360dd75a8a4e598b4e6f3c1e371d564d416ffb58470",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoUninst-Setup-v1.1.8.exe"
     },
     {
       "id": "neoplay",
