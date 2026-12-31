@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-31T12:56:36+09:00",
+  "generated": "2027-01-01T05:38:46+09:00",
   "repository": "https://github.com/sumatra3d/NeoSuite-Releases",
   "latest_tag": "latest",
   "apps": [
@@ -113,6 +113,17 @@
       "size": 2457238,
       "sha256": "042f0f73beb930ba907a9a1abe9decdaadc48d9d35bf582f66bbdbebec29d377",
       "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoGuard-Setup-v1.0.1.exe"
+    },
+    {
+      "id": "neoshot",
+      "name": "NeoShot",
+      "version": "1.0.0",
+      "exe": "NeoShot.exe",
+      "dir": "NeoShot",
+      "file": "NeoShot-Setup-v1.0.0.exe",
+      "size": 2297036,
+      "sha256": "e2447b76c47eba0289d7b594c4595bd7f9775a87283df5ddc759ecb9a1a4b751",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoShot-Setup-v1.0.0.exe"
     }
   ]
 }

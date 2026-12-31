@@ -1,6 +1,6 @@
 # NeoSuite-Releases — 설치본 전용 공개 배포 저장소
 
-NeoSuite 제품군(NeoUninst · NeoPlay · NeoBlock · NeoZip · NeoPad · NeoSee · NeoExplorer · NeoDoc · NeoUpdater)의
+NeoSuite 제품군 11종(NeoUninst · NeoPlay · NeoBlock · NeoZip · NeoPad · NeoSee · NeoExplorer · NeoDoc · NeoUpdater · NeoGuard · NeoShot)의
 **Windows 설치본(.exe) 공개 배포 저장소**입니다.
 
 - 이 저장소에는 **설치본 파일과 업데이트 매니페스트(`manifest.json`)만** 올라갑니다.
@@ -40,7 +40,7 @@ https://raw.githubusercontent.com/sumatra3d/NeoSuite-Releases/main/manifest.json
 
 | 필드 | 의미 |
 | --- | --- |
-| `id` | 앱 식별자(소문자) — `neouninst` `neoplay` `neoblock` `neozip` `neopad` `neosee` `neoexplorer` `neodoc` |
+| `id` | 앱 식별자(소문자) — `neouninst` `neoplay` `neoblock` `neozip` `neopad` `neosee` `neoexplorer` `neodoc` `neoupdater` `neoguard` `neoshot` |
 | `name` | 표시 이름 |
 | `version` | 최신 버전 (`X.Y.Z`) — 설치본 exe 의 `FileVersion` 과 비교합니다 |
 | `exe` · `dir` | 설치된 실행 파일 경로 `%LOCALAPPDATA%\NeoSuite\<dir>\<exe>` (NeoDoc 은 `NeoDoc\NeoHWP.exe`) |
@@ -53,14 +53,17 @@ https://raw.githubusercontent.com/sumatra3d/NeoSuite-Releases/main/manifest.json
 
 | 앱 | 버전 | 설치본 | 크기 (bytes) | SHA-256 |
 | --- | --- | --- | ---: | --- |
-| NeoUninst | 1.1.7 | `NeoUninst-Setup-v1.1.7.exe` | 2324160 | `1d08091c8840e1564d2d5d5943362e70a8b6a28298f1ea27d77876c23f3f360c` |
+| NeoUninst | 1.1.8 | `NeoUninst-Setup-v1.1.8.exe` | 2325123 | `ce03d0ed40bd0285d5921360dd75a8a4e598b4e6f3c1e371d564d416ffb58470` |
 | NeoPlay | 1.0.5 | `NeoPlay-Setup-v1.0.5.exe` | 37254654 | `aa072e3a67fd84cb8ed94f308af8ec4daf94f8b0bba46b5570cbf2c8baf257b9` |
 | NeoBlock | 1.0.4 | `NeoBlock-Setup-v1.0.4.exe` | 2374015 | `6168f02650fa845b9bad2fe4dd0c42899b9f11158c55ce8dad42da45c1e1a0b7` |
 | NeoZip | 1.0.6 | `NeoZip-Setup-v1.0.6.exe` | 3078970 | `a3a355d6c31f4f392ca7b925b5feca526ce799213dbcdb310c6d4677814b88c8` |
 | NeoPad | 1.2.7 | `NeoPad-Setup-v1.2.7.exe` | 2364653 | `31e87db3d05750e5ec18b3e967e9ce5aa70554413a9c1a4d8d656d3df58ec8ba` |
 | NeoSee | 2.2.7 | `NeoSee-Setup-v2.2.7.exe` | 2336241 | `93e169245b118afde9750c67e8d487ed31b53cdf7728147436d682c5c6da6c50` |
-| NeoExplorer | 1.0.3 | `NeoExplorer-Setup-v1.0.3.exe` | 2337592 | `5d4a28a39ca07951ba9808dab445b167c779bf5f66078336258ad6f6ae7a02a0` |
+| NeoExplorer | 1.0.4 | `NeoExplorer-Setup-v1.0.4.exe` | 2345127 | `687e014a73a26c6b0edf9962255af55778e5b371d6ad8885b00b99a8415e6372` |
 | NeoDoc | 1.1.1 | `NeoDoc-Setup-v1.1.1.exe` | 2389257 | `064ed5fa015229de4151d3328ca8c79621e7dc5b3e61de81a815b11de645f43a` |
+| NeoUpdater | 1.0.1 | `NeoUpdater-Setup-v1.0.1.exe` | 2317731 | `bd19761f2a1a56731beee7baf4accebfcd4232f97e620f777c53be8ab208f72b` |
+| NeoGuard | 1.0.1 | `NeoGuard-Setup-v1.0.1.exe` | 2457238 | `042f0f73beb930ba907a9a1abe9decdaadc48d9d35bf582f66bbdbebec29d377` |
+| NeoShot | 1.0.0 | `NeoShot-Setup-v1.0.0.exe` | 2297036 | `e2447b76c47eba0289d7b594c4595bd7f9775a87283df5ddc759ecb9a1a4b751` |
 
 내려받기 주소 형식:
 `https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/<설치본 파일명>`
