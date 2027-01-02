@@ -19,20 +19,20 @@ https://raw.githubusercontent.com/sumatra3d/NeoSuite-Releases/main/manifest.json
 ```json
 {
   "schema": 1,
-  "generated": "2027-01-02T00:37:49+09:00",
+  "generated": "2027-01-03T02:39:42+09:00",
   "repository": "https://github.com/sumatra3d/NeoSuite-Releases",
   "latest_tag": "latest",
   "apps": [
     {
       "id": "neosee",
       "name": "NeoSee",
-      "version": "2.2.9",
+      "version": "2.2.10",
       "exe": "NeoSee.exe",
       "dir": "NeoSee",
-      "file": "NeoSee-Setup-v2.2.9.exe",
-      "size": 2430491,
-      "sha256": "5eb32910d25882bb122c687336c7ffdf46dca9c3c6186243195ce67b2be7d190",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoSee-Setup-v2.2.9.exe"
+      "file": "NeoSee-Setup-v2.2.10.exe",
+      "size": 2431312,
+      "sha256": "7f4ae9692b47aee522c70d95fb3d09f39a87a529ee5db4216bc143564e601a6d",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoSee-Setup-v2.2.10.exe"
     }
   ]
 }
@@ -53,17 +53,17 @@ https://raw.githubusercontent.com/sumatra3d/NeoSuite-Releases/main/manifest.json
 
 | 앱 | 버전 | 설치본 | 크기 (bytes) | SHA-256 |
 | --- | --- | --- | ---: | --- |
-| NeoUninst | 1.1.9 | `NeoUninst-Setup-v1.1.9.exe` | 2325333 | `18ac716bb628bd9f488b99cfbb7e6f45ae7f752b913b27b1b02a267dc9e9facf` |
-| NeoPlay | 1.0.6 | `NeoPlay-Setup-v1.0.6.exe` | 37255857 | `092ec6c9cc3a16a4061a5d40e0952d04d9662cc49e104d160c4d10a6d90e2bc1` |
-| NeoBlock | 1.0.4 | `NeoBlock-Setup-v1.0.4.exe` | 2374015 | `6168f02650fa845b9bad2fe4dd0c42899b9f11158c55ce8dad42da45c1e1a0b7` |
-| NeoZip | 1.0.7 | `NeoZip-Setup-v1.0.7.exe` | 3079644 | `7dda27426cf9c86ee612cab3bbd56ceb915f89271727ce0aa7f51671e4cbca87` |
-| NeoPad | 1.2.8 | `NeoPad-Setup-v1.2.8.exe` | 2364826 | `e30ec4460d2a23bf05fc81609ec328bc77d67e5a1b69927f9a37701575706d12` |
-| NeoSee | 2.2.9 | `NeoSee-Setup-v2.2.9.exe` | 2430491 | `5eb32910d25882bb122c687336c7ffdf46dca9c3c6186243195ce67b2be7d190` |
-| NeoExplorer | 1.0.6 | `NeoExplorer-Setup-v1.0.6.exe` | 2345545 | `2b7a708630eeb6b61dab4e9ebb583348363b3bb0c91753c82e5355bb1b157189` |
-| NeoDoc | 1.1.3 | `NeoDoc-Setup-v1.1.3.exe` | 2399867 | `e04bca6beea2037234beed94433a1394375973eece6302465dd1cc944a69784c` |
-| NeoUpdater | 1.0.3 | `NeoUpdater-Setup-v1.0.3.exe` | 2317942 | `9de6bb4088a56ebb37a8f8f64e36bec009a11279e3a32370a4d4de3a8a7de016` |
-| NeoGuard | 1.0.3 | `NeoGuard-Setup-v1.0.3.exe` | 2462367 | `168c972b729145c81daddfa0ec95810cd955a9a9c161c73a38f7418f7409f5be` |
-| NeoShot | 1.0.1 | `NeoShot-Setup-v1.0.1.exe` | 2297108 | `a4b161be8c2d828d2280cd7e4425993711870716197afb4ccdcd9bca42b5db81` |
+| NeoUninst | 1.1.10 | `NeoUninst-Setup-v1.1.10.exe` | 2325307 | `216d85df70b30dda418dd868d947bc70c726a646571d1da2608982f0ac2fde9a` |
+| NeoPlay | 1.0.7 | `NeoPlay-Setup-v1.0.7.exe` | 37257542 | `b6449ef3ae8d18208c2ae1d4c54afaefd56b86fa4198517af7d481d3c3137140` |
+| NeoBlock | 1.0.5 | `NeoBlock-Setup-v1.0.5.exe` | 2374034 | `7274f532f60571f3ce266e8ea390aaafcd11536731078a81415cebde42df019a` |
+| NeoZip | 1.0.8 | `NeoZip-Setup-v1.0.8.exe` | 3079714 | `423e457371d77c4b1b76b1da0d450c44355f89c37bbed3f9477e2b7f6941b971` |
+| NeoPad | 1.2.9 | `NeoPad-Setup-v1.2.9.exe` | 2364901 | `a7aaeef852873648bab50f9695c4d4cdd9b4873819a71594650bd0e23c92e781` |
+| NeoSee | 2.2.10 | `NeoSee-Setup-v2.2.10.exe` | 2431312 | `7f4ae9692b47aee522c70d95fb3d09f39a87a529ee5db4216bc143564e601a6d` |
+| NeoExplorer | 1.0.7 | `NeoExplorer-Setup-v1.0.7.exe` | 2345754 | `b3f1ebe5920e76786ae0258a95f8f683b2dc087a78bf2284483ee8ce774be4dd` |
+| NeoDoc | 1.1.4 | `NeoDoc-Setup-v1.1.4.exe` | 2399874 | `26a7fa7f574d383575f2752edbf615a59dc63fdaa2282f7860f9ce64aff218fa` |
+| NeoUpdater | 1.0.4 | `NeoUpdater-Setup-v1.0.4.exe` | 2318024 | `0af7542f1b8952d1e8f8ef2bb04e58b784cb634ecffebd91da0de0ace1d1c93b` |
+| NeoGuard | 1.0.4 | `NeoGuard-Setup-v1.0.4.exe` | 2462323 | `9bfb4c6384234641a95a20cd07a5e60ac19b36c27d74ee9cd2ad28cc88dba5ee` |
+| NeoShot | 1.0.2 | `NeoShot-Setup-v1.0.2.exe` | 2297467 | `ac7f071873f33ebab81588a307d374f1b5e7776cdfd162abd674f6138531a0e8` |
 
 내려받기 주소 형식:
 `https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/<설치본 파일명>`
@@ -77,7 +77,7 @@ https://raw.githubusercontent.com/sumatra3d/NeoSuite-Releases/main/manifest.json
 ## 검증
 
 - 내려받은 설치본의 SHA-256 이 위 표 / `manifest.json` 과 일치하는지 확인하세요.
-  PowerShell: `Get-FileHash .\NeoSee-Setup-v2.2.9.exe -Algorithm SHA256`
+  PowerShell: `Get-FileHash .\NeoSee-Setup-v2.2.10.exe -Algorithm SHA256`
 - `NeoUpdater` 는 다운로드 후 SHA-256 을 자동 검증하며, 일치하지 않는 파일은 즉시 삭제하고 설치하지 않습니다.
 
 ## 새 버전 배포 절차 (관리자용)

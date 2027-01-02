@@ -1,129 +1,140 @@
 {
   "schema": 1,
-  "generated": "2027-01-02T00:37:49+09:00",
+  "generated": "2027-01-03T02:39:42+09:00",
   "repository": "https://github.com/sumatra3d/NeoSuite-Releases",
   "latest_tag": "latest",
   "apps": [
     {
       "id": "neouninst",
       "name": "NeoUninst",
-      "version": "1.1.9",
+      "version": "1.1.10",
       "exe": "NeoUninst.exe",
       "dir": "NeoUninst",
-      "file": "NeoUninst-Setup-v1.1.9.exe",
-      "size": 2325333,
-      "sha256": "18ac716bb628bd9f488b99cfbb7e6f45ae7f752b913b27b1b02a267dc9e9facf",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoUninst-Setup-v1.1.9.exe"
+      "file": "NeoUninst-Setup-v1.1.10.exe",
+      "size": 2325307,
+      "sha256": "216d85df70b30dda418dd868d947bc70c726a646571d1da2608982f0ac2fde9a",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoUninst-Setup-v1.1.10.exe",
+      "notes": "공통 폰트 11/12/9pt·줄간격 통일, 11pt 잘림 보정"
     },
     {
       "id": "neoplay",
       "name": "NeoPlay",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "exe": "NeoPlay.exe",
       "dir": "NeoPlay",
-      "file": "NeoPlay-Setup-v1.0.6.exe",
-      "size": 37255857,
-      "sha256": "092ec6c9cc3a16a4061a5d40e0952d04d9662cc49e104d160c4d10a6d90e2bc1",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoPlay-Setup-v1.0.6.exe"
+      "file": "NeoPlay-Setup-v1.0.7.exe",
+      "size": 37257542,
+      "sha256": "b6449ef3ae8d18208c2ae1d4c54afaefd56b86fa4198517af7d481d3c3137140",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoPlay-Setup-v1.0.7.exe",
+      "notes": "실행 직후 흰 배경 깜빡임 수정, 공통 폰트 11/12/9pt·목록 행 25px 통일"
     },
     {
       "id": "neoblock",
       "name": "NeoBlock",
-      "version": "1.0.4",
+      "version": "1.0.5",
       "exe": "NeoBlock.exe",
       "dir": "NeoBlock",
-      "file": "NeoBlock-Setup-v1.0.4.exe",
-      "size": 2374015,
-      "sha256": "6168f02650fa845b9bad2fe4dd0c42899b9f11158c55ce8dad42da45c1e1a0b7",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoBlock-Setup-v1.0.4.exe"
+      "file": "NeoBlock-Setup-v1.0.5.exe",
+      "size": 2374034,
+      "sha256": "7274f532f60571f3ce266e8ea390aaafcd11536731078a81415cebde42df019a",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoBlock-Setup-v1.0.5.exe",
+      "notes": "공통 폰트 11/12/9pt 통일, 조회 결과 도메인 줄 높이 보정 (hosts 로직 무변경)"
     },
     {
       "id": "neozip",
       "name": "NeoZip",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "exe": "NeoZip.exe",
       "dir": "NeoZip",
-      "file": "NeoZip-Setup-v1.0.7.exe",
-      "size": 3079644,
-      "sha256": "7dda27426cf9c86ee612cab3bbd56ceb915f89271727ce0aa7f51671e4cbca87",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoZip-Setup-v1.0.7.exe"
+      "file": "NeoZip-Setup-v1.0.8.exe",
+      "size": 3079714,
+      "sha256": "423e457371d77c4b1b76b1da0d450c44355f89c37bbed3f9477e2b7f6941b971",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoZip-Setup-v1.0.8.exe",
+      "notes": "공통 폰트 11/12/9pt·리포트 목록 행 25px 통일"
     },
     {
       "id": "neopad",
       "name": "NeoPad",
-      "version": "1.2.8",
+      "version": "1.2.9",
       "exe": "NeoPad.exe",
       "dir": "NeoPad",
-      "file": "NeoPad-Setup-v1.2.8.exe",
-      "size": 2364826,
-      "sha256": "e30ec4460d2a23bf05fc81609ec328bc77d67e5a1b69927f9a37701575706d12",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoPad-Setup-v1.2.8.exe"
+      "file": "NeoPad-Setup-v1.2.9.exe",
+      "size": 2364901,
+      "sha256": "a7aaeef852873648bab50f9695c4d4cdd9b4873819a71594650bd0e23c92e781",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoPad-Setup-v1.2.9.exe",
+      "notes": "공통 폰트 11/12/9pt 통일, 탭 바 30px·찾기/바꾸기 대화상자 11pt 보정"
     },
     {
       "id": "neosee",
       "name": "NeoSee",
-      "version": "2.2.9",
+      "version": "2.2.10",
       "exe": "NeoSee.exe",
       "dir": "NeoSee",
-      "file": "NeoSee-Setup-v2.2.9.exe",
-      "size": 2430491,
-      "sha256": "5eb32910d25882bb122c687336c7ffdf46dca9c3c6186243195ce67b2be7d190",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoSee-Setup-v2.2.9.exe"
+      "file": "NeoSee-Setup-v2.2.10.exe",
+      "size": 2431312,
+      "sha256": "7f4ae9692b47aee522c70d95fb3d09f39a87a529ee5db4216bc143564e601a6d",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoSee-Setup-v2.2.10.exe",
+      "notes": "하단 필름스트립 바로 삭제(우클릭 메뉴·Del)·분할선 상한 82%, 공통 폰트 11/12/9pt 통일"
     },
     {
       "id": "neoexplorer",
       "name": "NeoExplorer",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "exe": "NeoExplorer.exe",
       "dir": "NeoExplorer",
-      "file": "NeoExplorer-Setup-v1.0.6.exe",
-      "size": 2345545,
-      "sha256": "2b7a708630eeb6b61dab4e9ebb583348363b3bb0c91753c82e5355bb1b157189",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoExplorer-Setup-v1.0.6.exe"
+      "file": "NeoExplorer-Setup-v1.0.7.exe",
+      "size": 2345754,
+      "sha256": "b3f1ebe5920e76786ae0258a95f8f683b2dc087a78bf2284483ee8ce774be4dd",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoExplorer-Setup-v1.0.7.exe",
+      "notes": "공통 폰트 11/12/9pt·트리/목록 줄 25px 통일, 11pt 보정"
     },
     {
       "id": "neodoc",
       "name": "NeoDoc",
-      "version": "1.1.3",
+      "version": "1.1.4",
       "exe": "NeoHWP.exe",
       "dir": "NeoDoc",
-      "file": "NeoDoc-Setup-v1.1.3.exe",
-      "size": 2399867,
-      "sha256": "e04bca6beea2037234beed94433a1394375973eece6302465dd1cc944a69784c",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoDoc-Setup-v1.1.3.exe"
+      "file": "NeoDoc-Setup-v1.1.4.exe",
+      "size": 2399874,
+      "sha256": "26a7fa7f574d383575f2752edbf615a59dc63fdaa2282f7860f9ce64aff218fa",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoDoc-Setup-v1.1.4.exe",
+      "notes": "공통 폰트 11/12/9pt 통일, 11pt 확대 잘림 보정"
     },
     {
       "id": "neoupdater",
       "name": "NeoUpdater",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "exe": "NeoUpdater.exe",
       "dir": "NeoUpdater",
-      "file": "NeoUpdater-Setup-v1.0.3.exe",
-      "size": 2317942,
-      "sha256": "9de6bb4088a56ebb37a8f8f64e36bec009a11279e3a32370a4d4de3a8a7de016",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoUpdater-Setup-v1.0.3.exe"
+      "file": "NeoUpdater-Setup-v1.0.4.exe",
+      "size": 2318024,
+      "sha256": "0af7542f1b8952d1e8f8ef2bb04e58b784cb634ecffebd91da0de0ace1d1c93b",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoUpdater-Setup-v1.0.4.exe",
+      "notes": "공통 폰트 11/12/9pt·하단 액션 바 52px 통일, QA manifest 버전 상한 검사"
     },
     {
       "id": "neoguard",
       "name": "NeoGuard",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "exe": "NeoGuard.exe",
       "dir": "NeoGuard",
-      "file": "NeoGuard-Setup-v1.0.3.exe",
-      "size": 2462367,
-      "sha256": "168c972b729145c81daddfa0ec95810cd955a9a9c161c73a38f7418f7409f5be",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoGuard-Setup-v1.0.3.exe"
+      "file": "NeoGuard-Setup-v1.0.4.exe",
+      "size": 2462323,
+      "sha256": "9bfb4c6384234641a95a20cd07a5e60ac19b36c27d74ee9cd2ad28cc88dba5ee",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoGuard-Setup-v1.0.4.exe",
+      "notes": "공통 폰트 11/12/9pt 통일, 11pt 보정(액션 바·대시보드·컬럼 폭)"
     },
     {
       "id": "neoshot",
       "name": "NeoShot",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "exe": "NeoShot.exe",
       "dir": "NeoShot",
-      "file": "NeoShot-Setup-v1.0.1.exe",
-      "size": 2297108,
-      "sha256": "a4b161be8c2d828d2280cd7e4425993711870716197afb4ccdcd9bca42b5db81",
-      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoShot-Setup-v1.0.1.exe"
+      "file": "NeoShot-Setup-v1.0.2.exe",
+      "size": 2297467,
+      "sha256": "ac7f071873f33ebab81588a307d374f1b5e7776cdfd162abd674f6138531a0e8",
+      "url": "https://github.com/sumatra3d/NeoSuite-Releases/releases/download/latest/NeoShot-Setup-v1.0.2.exe",
+      "notes": "복사 후 닫기 ON/OFF 토글 옵션, 공통 폰트 11/12/9pt 통일"
     }
   ]
 }
